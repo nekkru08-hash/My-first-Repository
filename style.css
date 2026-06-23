@@ -2,22 +2,29 @@
     margin: 0;
 }
 
-.box {
-    width: 300px;
-    height: 200px;
-    margin: auto;
-    /* border-radius: 100%; */
-    margin-top: 100px;
-    background: linear-gradient( rgba(255, 0, 0, 0.263), rgba(255, 255, 0, 0.249)), url(/image.png);
-    background-position: center;
-    background-repeat: no-repeat;
-    background-size: cover;
+.item1 {
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    position: relative;
+    top: 100px;
+    left: 100px;
 }
 
-.box:hover {
-    width: 500px;
-    background: linear-gradient( rgba(55, 0, 255, 0.263), rgba(255, 255, 0, 0.37)), url(/image.png);
-    background-position: center;
-    background-repeat: no-repeat;
-    background-size: cover;
+.item2 {
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    position: relative;
+    top: 100px;
+    left: 100px;
+}
+
+.item3 {
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    position: relative;
+    top: 100px;
+    left: 100px;
 }
